@@ -5,15 +5,20 @@
 <p>Địa điểm thi công: Lam Sơn, Phường 2, Quận Tân Bình</p>
 <p>Phong cách thiết kế: Hiện Đại</p>
 <p>Diện tích: 5m x 15m</p>
+
 ![Mẫu cải tạo nhà phố hiện đại](https://drhome.com.vn/wp-content/uploads/2023/12/mau-1.png)
-<p>Đây là dự án [Cải tạo nhà phố đẹp](https://drhome.com.vn/mau-cai-tao-nha-pho-dep/) theo phong cách hiện đại, tích hợp đầy đủ tiện ích thông minh. Kiến trúc sư của Dr Home đặt sự chú trọng lớn vào việc bố trí khoa học, nhằm tối ưu hóa công năng sử dụng và diện tích trong ngôi nhà.</p>
+
+Đây là dự án [Cải tạo nhà phố đẹp](https://drhome.com.vn/mau-cai-tao-nha-pho-dep/) theo phong cách hiện đại, tích hợp đầy đủ tiện ích thông minh. Kiến trúc sư của Dr Home đặt sự chú trọng lớn vào việc bố trí khoa học, nhằm tối ưu hóa công năng sử dụng và diện tích trong ngôi nhà.
+
 ![Phong cách hiện đại](https://drhome.com.vn/wp-content/uploads/2023/12/5.png)
+
 <p>Sự hòa quyện giữa ánh sáng tự nhiên và đèn chiếu sáng được kết hợp một cách hài hòa, tạo nên không gian sống ấm áp và sang trọng. Việc lựa chọn vật liệu xây dựng và nội thất, từ những chi tiết nhỏ nhất, đều được thực hiện với sự cân nhắc tỉ mỉ, nhằm tạo ra một môi trường sống cao cấp, mang đến sự thoải mái cho tất cả các thành viên trong gia đình.</p>
 <h3>Mẫu 2: Cải tạo nhà phố đẹp, sang trọng, đẳng cấp cùng phong cách tân cổ điển</h3>
 <p>Chủ đầu tư: Chị Hương</p>
 <p>Địa điểm thi công: Quận Tân Bình</p>
 <p>Phong cách thiết kế: Tân Cổ Điển</p>
 <p>Diện tích: 6m x 20m</p>
+
 ![Cải tạo nhà phố phong cách tân cổ điển](https://drhome.com.vn/wp-content/uploads/2023/12/3.png)
 <p>Dự án cải tạo nhà phố nổi bật với vẻ đẹp sang trọng, mang đậm chất kiến trúc tân cổ điển. Ngôi nhà thu hút mọi ánh nhìn bởi hệ thống phào chỉ tinh tế và công phu, tạo nên một diện mạo lôi cuốn không giới hạn. Cửa ra vào và nội thất bên trong được chế tác từ gỗ màu nâu quyến rũ, kết hợp tinh tế với gam màu trắng, tạo ra một không gian trang trí đầy uy quyền và đẳng cấp. Tuy nhiên, để xây dựng một công trình như vậy đòi hỏi sự nỗ lực đáng kể và tay nghề tinh tế từ đội ngũ thi công.</p>
 <h3>Mẫu 3: Sự hài hòa và tính độc đáo trong ngôn ngữ thiết kế hiện đại</h3>
@@ -22,24 +27,29 @@
 <p>Phong cách thiết kế: Hiện đại</p>
 <p>Diện tích: 4mx18m</p>
 ![Nhà phố hiện đại chú Vương](	https://drhome.com.vn/wp-content/uploads/2023/12/6-1.png)
+
 <p>Căn nhà hiện đại đặt biệt chú trọng vào việc sắp xếp và tận dụng không gian một cách thông minh, tập trung vào việc tối ưu hóa công năng của từng khu vực kết hợp với nội thất thiết kế tối giản, tiện nghi và tiết kiệm năng lượng. Sự kết hợp hoàn hảo giữa ánh sáng tự nhiên và không gian xanh cây được thực hiện một cách hài hòa, tạo nên không khí thẩm mỹ và hình khối độc đáo, mang đến cho ngôi nhà cảm giác rộng rãi và tự do, là lựa chọn hoàn hảo cho những người yêu thích phong cách hiện đại.</p>
 <h3>Mẫu 4: Ngôi nhà mang phong cách kiến trúc hình khối mạnh mẽ</h3> 
 <p>Chủ đầu tư: Chị Thúy</p>
 <p>Địa điểm thi công: Đà Lạt</p>
 <p>Phong cách thiết kế: Hiện đại</p>
 <p>Diện tích: 10m x 15m</p>
+
 ![Kiến trúc hình khối mạnh mẽ](https://drhome.com.vn/wp-content/uploads/2023/12/1-1.png)
+
 <p>Dừng một chốc để ngắm nhìn mẫu thiết kế cải tạo nhà phố độc đáo và đẹp này, bạn sẽ ngay lập tức cảm nhận được sự năng động toát lên từ mỗi khối kiến trúc mạnh mẽ. Việc thiết kế các ô cửa lớn không chỉ mang lại không gian thoáng đãng bên trong, mà còn tạo sự hòa quyện tuyệt vời với ánh sáng tự nhiên. Điều đặc biệt, việc chăm sóc kỹ lưỡng xung quanh ngôi nhà với những khu vườn xanh mát tạo ra những không gian sống sống động và gần gũi với thiên nhiên. Đối với những người yêu thích hình khối, đây là sự lựa chọn hoàn hảo cho ý tưởng cải tạo nhà phố đẹp, xuất sắc và đẳng cấp, một trải nghiệm không thể bỏ qua!</p>
 <h3>Mẫu 5: Bản giao hưởng giữa văn hóa phương Đông và phương Tây</h3> 
 <p>Chủ đầu tư: Anh Lộc</p>
 <p>Địa điểm thi công: Verosa Park Khang Điền, Quận 9</p>
 <p>Phong cách thiết kế: Đông Dương ( Indochine Style)</p> 
 <p>Diện tích: 6m x 17m</p>
+
 ![Phong cách Đông Dương](https://drhome.com.vn/wp-content/uploads/2023/12/2.png)
+
 <p>Mặc dù thời gian đã trôi qua vài thập kỷ, những tác phẩm kiến trúc mà Pháp để lại vẫn tỏa sáng với vẻ đẹp kiên cố và độc đáo. Trong số đó, phong cách Indochine là một minh chứng rõ nét cho sự hòa quyện tinh tế giữa truyền thống của Á Đông và vẻ lãng mạn, hiện đại của kiến trúc Pháp. Mọi người không thể không chú ý đến sự giản dị, thân thiện của các trang trí cơ bản như giường, chăn, gối... thay vì những bộ bàn ghế phức tạp.</p>
 <h2>3. Những điều cần lưu ý khi thi công cải tạo nhà phố</h2>
 <h3>3.1. Xác định tài chính gia đình</h3>
-<p>Khi quyết định mua nhà, bạn đã đầu tư một khoản tiền lớn, vì vậy việc lên kế hoạch tài chính để cải tạo và sửa chữa theo ý muốn và nhu cầu gia đình là rất quan trọng.</p>[cải tạo nhà phố đẹp](https://drhome.com.vn/mau-cai-tao-nha-pho-dep/)
+Khi quyết định mua nhà, bạn đã đầu tư một khoản tiền lớn, vì vậy việc lên kế hoạch tài chính để cải tạo và sửa chữa theo ý muốn và nhu cầu gia đình là rất quan trọng.
 <h3>3.2. Xác định mục đích cải tạo nhà phố</h3>
 <p>Việc đặt ra mục đích chính sử dụng nhà sau khi cải tạo là quan trọng, ảnh hưởng đến thiết kế và ngân sách. Nếu bạn muốn mở rộng không gian như phòng bếp, phòng khách, bạn cần điều chỉnh không gian khác. Đối với việc cải tạo để bán, cần xem xét về tiêu chí tiết kiệm để đảm bảo lợi nhuận cho cả bên bán và bên mua.</p>
 <h3>3.3. Lựa chọn đơn vị thiết kế và thi công cùng một đơn vị</h3>
@@ -75,11 +85,3 @@
 <p>* Lưu ý kỹ về vấn đề che chắn lưới, bạt và an toàn lao động trong quá trình thi công. Điều này đảm bảo sự an toàn cho người lao động và ngăn chặn rủi ro tai nạn.</p>
 <p>* Lưu ý về việc thi công có thể ảnh hưởng đến công trình lân cận hay không và lên phương án dự phòng, khắc phục. Điều này giúp giảm thiểu ảnh hưởng đến môi trường xung quanh và quan hệ với hàng xóm.</p>
 <p>* Lựa chọn đơn vị thi công có uy tín và kinh nghiệm để đảm bảo rằng công trình sẽ được triển khai đúng tiến độ và đạt chất lượng mong muốn. Tham khảo ý kiến và đánh giá từ người tiêu dùng trước khi quyết định hợp tác với đơn vị thi công.</p>
-
-
-
-
-
-
-
-
