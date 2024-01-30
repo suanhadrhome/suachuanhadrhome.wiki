@@ -16,7 +16,7 @@ Vimeo: [https://vimeo.com/suachuanhadrhome](https://vimeo.com/suachuanhadrhome)
 
 Linkedin: [https://www.linkedin.com/in/suachuanhadrhome/](https://www.linkedin.com/in/suachuanhadrhome/) - [https://www.linkedin.com/company/doctorhome/](https://www.linkedin.com/company/doctorhome/)
 
-Facebook: [https://www.facebook.com/drhome.com.vn](ttps://www.facebook.com/drhome.com.vn)
+Facebook: [https://www.facebook.com/drhome.com.vn](https://www.facebook.com/drhome.com.vn)
 
 VK: [https://vk.com/suachuanhadrhome](https://vk.com/suachuanhadrhome)
 
