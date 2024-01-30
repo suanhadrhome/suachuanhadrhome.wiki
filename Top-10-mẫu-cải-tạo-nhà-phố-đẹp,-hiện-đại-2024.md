@@ -26,6 +26,7 @@
 <p>Địa điểm thi công: Quận 1</p>
 <p>Phong cách thiết kế: Hiện đại</p>
 <p>Diện tích: 4mx18m</p>
+
 ![Nhà phố hiện đại chú Vương](	https://drhome.com.vn/wp-content/uploads/2023/12/6-1.png)
 
 <p>Căn nhà hiện đại đặt biệt chú trọng vào việc sắp xếp và tận dụng không gian một cách thông minh, tập trung vào việc tối ưu hóa công năng của từng khu vực kết hợp với nội thất thiết kế tối giản, tiện nghi và tiết kiệm năng lượng. Sự kết hợp hoàn hảo giữa ánh sáng tự nhiên và không gian xanh cây được thực hiện một cách hài hòa, tạo nên không khí thẩm mỹ và hình khối độc đáo, mang đến cho ngôi nhà cảm giác rộng rãi và tự do, là lựa chọn hoàn hảo cho những người yêu thích phong cách hiện đại.</p>
