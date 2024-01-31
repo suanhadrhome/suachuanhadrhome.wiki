@@ -99,6 +99,26 @@ Mọi công trình thực hiện bởi Công ty Sửa chữa nhà Doctor Home đ
 
 "Dịch vụ sửa nhà của Dr Home rất chuyên nghiệp và nhanh chóng. Tôi sẽ tiếp tục đồng hành cùng họ trong những dự án tương lai." - Anh Tuấn, quận 3.
 
+## 8. Liên hệ Dr Home - công ty sửa nhà chuyên nghiệp tại TPHCM
+
+Nếu bạn đang cần một dịch vụ thi công sửa chữa nhà phố, biệt thự uy tín chất lượng, liên hệ Doctor Home để được đội ngũ kỹ sư chúng tôi hỗ trợ tư vấn chi tiết nhé! Sau khi tiếp nhận thông tin về công trình, thông tin này sẽ được chuyển cho kỹ sư/kiến trúc sư & liên hệ khách hàng để khảo sát, tư vấn trực tiếp tại công trình, sau đó tiến hành báo giá. 
+
+Công ty TNHH Sửa chữa nhà Doctor Home
+
+Mã số thuế: 0315058363
+
+Điện thoại: 0901.172.859
+
+Email: [cskh.drhome@gmail.com](mailto:cskh.drhome@gmail.com)
+
+Website: https://drhome.com.vn/
+
+Chỉ đường Doctor Home Quận 10: https://g.page/drhome1707
+
+Trụ sở: 22 Đường số 8, Khu Z756, Phường 12, Quận 10, TP HCM
+
+Văn phòng: 102 Đường 291 (Verosa Park), Phường Phú Hữu, TP Thủ Đức
+
 
 
 
